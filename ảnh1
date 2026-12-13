@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Kỷ niệm cô trò</title>
+<style>
+  body {
+    margin: 0;
+    background: #1e1e24;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  svg {
+    width: 100%;
+    max-width: 540px;
+    height: auto;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    background: #eef2f5;
+  }
+</style>
+</head>
+<body>
+
+<svg viewBox="0 0 600 750" xmlns="http://w3.org">
+  <defs>
+    <!-- Đổ bóng và chuyển sắc cho da, tóc, áo -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7fafc"/>
+      <stop offset="100%" stop-color="#dce4ec"/>
+    </linearGradient>
+    <linearGradient id="skin1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fad2bc"/>
+      <stop offset="100%" stop-color="#e3a88b"/>
+    </linearGradient>
+    <linearGradient id="skin2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5c6ad"/>
+      <stop offset="100%" stop-color="#d99b7c"/>
+    </linearGradient>
+    <linearGradient id="blueShirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4ebff"/>
+      <stop offset="100%" stop-color="#9ec9f0"/>
+    </linearGradient>
+    <linearGradient id="aoDai" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b4c6d9"/>
+      <stop offset="100%" stop-color="#7c92a8"/>
+    </linearGradient>
+    <radialGradient id="blush" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff8fa3" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff8fa3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 1. NỀN TRỜI, TÁN CÂY & MÁI TÔN NHÀ XE -->
+  <rect width="600" height="750" fill="url(#sky)"/>
+  <!-- Sân xi măng -->
+  <rect x="0" y="420" width="600" height="330" fill="#c7c4bf"/>
+  <!-- Mái tôn cong -->
+  <path d="M 0 230 Q 300 205 600 230 L 600 310 Q 300 285 0 310 Z" fill="#cca793"/>
+  <g stroke="#9c7561" stroke-width="3" opacity="0.6">
+    <line x1="30" y1="228" x2="30" y2="308"/><line x1="70" y1="224" x2="70" y2="304"/>
+    <line x1="110" y1="221" x2="110" y2="301"/><line x1="150" y1="219" x2="150" y2="299"/>
+    <line x1="450" y1="219" x2="450" y2="299"/><line x1="490" y1="221" x2="490" y2="301"/>
+    <line x1="530" y1="224" x2="530" y2="304"/><line x1="570" y1="228" x2="570" y2="308"/>
+  </g>
+  <!-- Tán cây xanh hai bên góc trên -->
+  <g fill="#2e592c">
+    <circle cx="40" cy="40" r="95"/><circle cx="130" cy="20" r="80"/><circle cx="210" cy="10" r="65"/>
+    <circle cx="560" cy="40" r="100"/><circle cx="460" cy="25" r="85"/><circle cx="380" cy="15" r="60"/>
+  </g>
+  <g fill="#487d44" opacity="0.8">
+    <circle cx="70" cy="70" r="60"/><circle cx="160" cy="50" r="50"/>
+    <circle cx="520" cy="75" r="65"/><circle cx="430" cy="55" r="50"/>
+  </g>
+
+  <!-- 2. BẠN NỮ BÊN TRÁI (ÁO XANH NHẠT & BÁNH KEM) -->
+  <!-- Tóc sau -->
+  <path d="M 110 260 C 100 180, 240 180, 230 260 L 245 430 L 95 430 Z" fill="#1c1616"/>
+  <!-- Quần jean -->
+  <path d="M 105 560 L 245 560 L 255 750 L 95 750 Z" fill="#7d848c"/>
+  <line x1="175" y1="600" x2="175" y2="750" stroke="#5a6066" stroke-width="3"/>
+  <!-- Áo kiểu xanh nhạt bèo nhún -->
+  <path d="M 85 370 Q 170 355 255 370 L 270 575 Q 170 595 80 575 Z" fill="url(#blueShirt)" stroke="#8cb8e0" stroke-width="2"/>
+  <!-- Tay áo phồng -->
+  <ellipse cx="82" cy="420" rx="28" ry="45" fill="url(#blueShirt)" stroke="#8cb8e0" stroke-width="2"/>
+  <ellipse cx="258" cy="420" rx="28" ry="45" fill="url(#blueShirt)" stroke="#8cb8e0" stroke-width="2"/>
+  <!-- Cổ & Dây chuyền -->
+  <path d="M 152 330 L 188 330 L 194 375 Q 170 395 146 375 Z" fill="url(#skin1)"/>
+  <path d="M 148 368 Q 170 402 192 368" fill="none" stroke="#444" stroke-width="1.5"/>
+  <circle cx="170" cy="386" r="3" fill="#222"/>
+
+  <!-- Khuôn mặt bạn nữ -->
+  <path d="M 122 255 C 122 205, 218 205, 218 255 C 218 315, 195 342, 170 342 C 145 342, 122 315, 122 255 Z" fill="url(#skin1)"/>
+  <!-- Kẹp tóc hồng bên trái -->
+  <ellipse cx="122" cy="242" rx="8" ry="13" transform="rotate(-15 122 242)" fill="#ffb3c6" stroke="#ff8fab" stroke-width="1.5"/>
+  <!-- Tóc mái rẽ ngôi -->
+  <path d="M 120 265 C 120 205, 170 200, 170 225 C 150 235, 130 255, 120 285 Z" fill="#1c1616"/>
+  <path d="M 220 265 C 220 205, 170 200, 170 225 C 190 235, 210 255, 220 285 Z" fill="#1c1616"/>
+  <!-- Má hồng -->
+  <circle cx="142" cy="292" r="14" fill="url(#blush)"/>
+  <circle cx="198" cy="292" r="14" fill="url(#blush)"/>
+  <!-- Lông mày -->
+  <path d="M 136 265 Q 148 260 158 265" fill="none" stroke="#2b201d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 182 265 Q 192 260 204 265" fill="none" stroke="#2b201d" stroke-width="3" stroke-linecap="round"/>
+  <!-- Đôi mắt long lanh -->
+  <ellipse cx="148" cy="276" rx="6.5" ry="4.5" fill="#1a1414"/>
+  <circle cx="146" cy="274.5" r="1.8" fill="#ffffff"/>
+  <ellipse cx="192" cy="276" rx="6.5" ry="4.5" fill="#1a1414"/>
+  <circle cx="190" cy="274.5" r="1.8" fill="#ffffff"/>
+  <!-- Sống mũi -->
+  <path d="M 170 278 L 168 296 Q 170 299 173 296" fill="none" stroke="#c9896b" stroke-width="2" stroke-linecap="round"/>
+  <!-- Miệng cười mỉm dịu dàng -->
+  <path d="M 155 312 Q 170 322 185 312" fill="none" stroke="#c95b6b" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 3. CHIẾC BÁNH KEM DÂU TÂY TRÊN TAY BẠN NỮ -->
+  <g transform="translate(95, 445)">
+    <!-- Đế bánh trắng -->
+    <polygon points="0,85 150,85 162,96 -12,96" fill="#ffffff" stroke="#d9d9d9" stroke-width="1.5"/>
+    <!-- Chữ đỏ trên đế bánh -->
+    <line x1="15" y1="91" x2="135" y2="91" stroke="#e63946" stroke-width="2" stroke-dasharray="6,3"/>
+    <!-- Thân bánh kem vàng nhạt -->
+    <rect x="20" y="25" width="110" height="60" rx="6" fill="#fff6d6" stroke="#ebdcb0" stroke-width="1.5"/>
+    <!-- Lớp kem xanh dương chảy viền -->
+    <path d="M 20 25 L 130 25 L 130 42 Q 120 52 112 40 Q 104 54 95 41 Q 85 50 75 40 Q 65 55 55 41 Q 45 50 35 40 Q 26 50 20 42 Z" fill="#6ec4f7"/>
+    <!-- Lớp kem trắng trên mặt -->
+    <ellipse cx="75" cy="25" rx="55" ry="8" fill="#ffffff"/>
+    <!-- 3 quả dâu tây đỏ tươi -->
+    <path d="M 42 23 C 36 10, 52 10, 46 23 Z" fill="#e62e2e"/>
+    <path d="M 75 22 C 68 8, 86 8, 79 22 Z" fill="#e62e2e"/>
+    <path d="M 106 23 C 100 10, 116 10, 110 23 Z" fill="#e62e2e"/>
+    <!-- Đôi tay đỡ bánh -->
+    <ellipse cx="12" cy="82" rx="14" ry="9" fill="url(#skin1)"/>
+    <ellipse cx="138" cy="82" rx="14" ry="9" fill="url(#skin1)"/>
+  </g>
+
+  <!-- 4. CÔ GIÁO BÊN PHẢI (ÁO DÀI XÁM XANH & BÓ HOA TRÁI CÂY) -->
+  <!-- Tóc búi sau -->
+  <circle cx="365" cy="235" r="56" fill="#171313"/>
+  <!-- Áo dài xám xanh -->
+  <path d="M 275 365 Q 365 350 465 365 L 495 750 L 265 750 Z" fill="url(#aoDai)" stroke="#6d8296" stroke-width="2"/>
+  <!-- Tay áo phồng bên phải -->
+  <ellipse cx="475" cy="435" rx="35" ry="55" transform="rotate(-15 475 435)" fill="url(#aoDai)" stroke="#6d8296" stroke-width="2"/>
+  <!-- Cổ & Dải ruy băng vàng rực -->
+  <path d="M 345 325 L 385 325 L 395 385 L 335 385 Z" fill="url(#skin2)"/>
+  <path d="M 332 365 L 365 445 L 398 365" fill="none" stroke="#f7c948" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M 332 365 L 365 445 L 398 365" fill="none" stroke="#e63946" stroke-width="3" stroke-dasharray="8,6"/>
+
+  <!-- Khuôn mặt cô giáo -->
+  <path d="M 315 250 C 315 200, 415 200, 415 250 C 415 310, 392 338, 365 338 C 338 338, 315 310, 315 250 Z" fill="url(#skin2)"/>
+  <!-- Tóc mái chéo tự nhiên -->
+  <path d="M 312 265 C 312 198, 418 198, 418 265 C 395 230, 355 225, 312 265 Z" fill="#171313"/>
+  <!-- Má hồng -->
+  <circle cx="336" cy="286" r="15" fill="url(#blush)"/>
+  <circle cx="394" cy="286" r="15" fill="url(#blush)"/>
+  <!-- Lông mày -->
+  <path d="M 330 260 Q 342 254 352 260" fill="none" stroke="#261c1a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 378 260 Q 388 254 400 260" fill="none" stroke="#261c1a" stroke-width="3" stroke-linecap="round"/>
+  <!-- Đôi mắt cười hiền hậu -->
+  <path d="M 334 272 Q 343 265 352 272" fill="none" stroke="#1a1414" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 378 272 Q 387 265 396 272" fill="none" stroke="#1a1414" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Sống mũi -->
+  <path d="M 365 272 L 363 291 Q 365 294 368 291" fill="none" stroke="#c28061" stroke-width="2" stroke-linecap="round"/>
+  <!-- Nụ cười tươi rạng rỡ khoe răng -->
+  <path d="M 345 304 Q 365 326 385 304 Z" fill="#ffffff" stroke="#c94a5a" stroke-width="2.5"/>
+
+  <!-- 5. BÓ HOA TRÁI CÂY MẶT CƯỜI RỰC RỠ -->
+  <g transform="translate(245, 420)">
+    <!-- Lá xanh trang trí phía sau -->
+    <polygon points="30,60 15,0 65,45" fill="#4f8a42"/>
+    <polygon points="180,65 215,10 150,55" fill="#3d7332"/>
+    <!-- Các loại trái cây nhiều màu sắc có vẽ mặt cười -->
+    <!-- Bắp ngô vàng -->
+    <ellipse cx="105" cy="40" rx="16" ry="26" fill="#ffd166" stroke="#e0a82e" stroke-width="1.5"/>
+    <!-- Quả cam & quýt -->
+    <circle cx="65" cy="75" r="22" fill="#f77f00"/>
+    <circle cx="60" cy="72" r="2.5" fill="#111"/><circle cx="72" cy="72" r="2.5" fill="#111"/>
+    <path d="M 63 78 Q 66 82 69 78" fill="none" stroke="#111" stroke-width="1.5"/>
+
+    <circle cx="145" cy="72" r="21" fill="#fcbf49"/>
+    <circle cx="140" cy="69" r="2.5" fill="#111"/><circle cx="151" cy="69" r="2.5" fill="#111"/>
+
+    <!-- Quả ổi xanh chính giữa -->
+    <ellipse cx="108" cy="105" rx="26" ry="30" fill="#8ac926"/>
+    <circle cx="100" cy="100" r="3" fill="#111"/><circle cx="116" cy="100" r="3" fill="#111"/>
+    <path d="M 104 108 Q 108 114 112 108" fill="none" stroke="#111" stroke-width="2"/>
+
+    <!-- Quả đào hồng bên phải có nơ đỏ -->
+    <circle cx="172" cy="102" r="23" fill="#ff9f80"/>
+    <circle cx="166" cy="99" r="2.5" fill="#111"/><circle cx="178" cy="99" r="2.5" fill="#111"/>
+    <path d="M 165 78 L 180 84 L 180 74 L 165 84 Z" fill="#e63946"/>
+
+    <!-- Quả táo đỏ bên trái -->
+    <circle cx="48" cy="122" r="22" fill="#e63946"/>
+    <!-- Quả chanh xanh dưới -->
